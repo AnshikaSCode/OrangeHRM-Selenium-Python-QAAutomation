@@ -1,0 +1,141 @@
+2026-07-20 02:22:52,697 | INFO | Logger is working!
+2026-07-20 02:24:24,194 | INFO | Logger is working!
+2026-07-20 02:24:26,427 | INFO | ========== Invalid Login Test Started ==========
+2026-07-20 02:24:26,428 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:24:33,413 | INFO | Entering Username : Admin
+2026-07-20 02:24:33,875 | INFO | Entering Password
+2026-07-20 02:24:34,004 | INFO | Clicking Login Button
+2026-07-20 02:24:34,106 | INFO | Invalid Credentials Displayed
+2026-07-20 02:24:36,373 | INFO | Invalid Login Verified
+2026-07-20 02:24:36,374 | INFO | ========== Invalid Login Test Finished ==========
+2026-07-20 02:24:41,117 | INFO | ========== Login Test Started ==========
+2026-07-20 02:24:41,118 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:24:50,116 | INFO | Entering Username : Admin
+2026-07-20 02:24:50,771 | INFO | Entering Password
+2026-07-20 02:24:50,871 | INFO | Clicking Login Button
+2026-07-20 02:24:53,343 | INFO | Login Successful
+2026-07-20 02:24:53,344 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:24:58,071 | INFO | ========== Login Test Started ==========
+2026-07-20 02:24:58,075 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:25:08,054 | INFO | Entering Username : Admin
+2026-07-20 02:25:08,599 | INFO | Entering Password
+2026-07-20 02:25:08,740 | INFO | Clicking Login Button
+2026-07-20 02:25:08,797 | INFO | Invalid Credentials Displayed
+2026-07-20 02:25:10,548 | INFO | Login Failed Successfully
+2026-07-20 02:25:10,549 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:25:15,129 | INFO | ========== Login Test Started ==========
+2026-07-20 02:25:15,130 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:25:23,074 | INFO | Entering Username : Wrong
+2026-07-20 02:25:23,949 | INFO | Entering Password
+2026-07-20 02:25:24,053 | INFO | Clicking Login Button
+2026-07-20 02:25:25,338 | INFO | Invalid Credentials Displayed
+2026-07-20 02:25:25,848 | INFO | Login Failed Successfully
+2026-07-20 02:25:25,848 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:25:30,482 | INFO | ========== Login Test Started ==========
+2026-07-20 02:25:30,484 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:25:32,783 | INFO | Entering Username : Wrong
+2026-07-20 02:25:39,793 | INFO | Entering Password
+2026-07-20 02:25:39,890 | INFO | Clicking Login Button
+2026-07-20 02:25:39,943 | INFO | Invalid Credentials Displayed
+2026-07-20 02:25:41,770 | INFO | Login Failed Successfully
+2026-07-20 02:25:41,771 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:25:46,490 | INFO | ========== Logout Test Started ==========
+2026-07-20 02:25:46,491 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:25:53,385 | INFO | Entering Username : Admin
+2026-07-20 02:25:53,979 | INFO | Entering Password
+2026-07-20 02:25:54,104 | INFO | Clicking Login Button
+2026-07-20 02:25:57,542 | INFO | Logout Successful
+2026-07-20 02:25:57,543 | INFO | ========== Logout Test Finished ==========
+2026-07-20 02:26:27,087 | INFO | Logger is working!
+2026-07-20 02:26:28,723 | INFO | ========== Invalid Login Test Started ==========
+2026-07-20 02:26:28,724 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:26:36,677 | INFO | Entering Username : Admin
+2026-07-20 02:26:37,275 | INFO | Entering Password
+2026-07-20 02:26:37,373 | INFO | Clicking Login Button
+2026-07-20 02:26:37,432 | INFO | Invalid Credentials Displayed
+2026-07-20 02:26:39,340 | INFO | Invalid Login Verified
+2026-07-20 02:26:39,341 | INFO | ========== Invalid Login Test Finished ==========
+2026-07-20 02:26:43,906 | INFO | ========== Login Test Started ==========
+2026-07-20 02:26:43,906 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:26:53,688 | INFO | Entering Username : Admin
+2026-07-20 02:26:54,572 | INFO | Entering Password
+2026-07-20 02:26:54,658 | INFO | Clicking Login Button
+2026-07-20 02:26:57,097 | INFO | Login Successful
+2026-07-20 02:26:57,097 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:27:02,064 | INFO | ========== Login Test Started ==========
+2026-07-20 02:27:02,065 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:27:10,751 | INFO | Entering Username : Admin
+2026-07-20 02:27:11,745 | INFO | Entering Password
+2026-07-20 02:27:11,828 | INFO | Clicking Login Button
+2026-07-20 02:27:11,887 | INFO | Invalid Credentials Displayed
+2026-07-20 02:27:13,984 | INFO | Login Failed Successfully
+2026-07-20 02:27:13,984 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:27:18,647 | INFO | ========== Login Test Started ==========
+2026-07-20 02:27:18,648 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:27:27,508 | INFO | Entering Username : Wrong
+2026-07-20 02:27:28,180 | INFO | Entering Password
+2026-07-20 02:27:28,261 | INFO | Clicking Login Button
+2026-07-20 02:27:28,309 | INFO | Invalid Credentials Displayed
+2026-07-20 02:27:29,549 | INFO | Login Failed Successfully
+2026-07-20 02:27:29,549 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:27:34,132 | INFO | ========== Login Test Started ==========
+2026-07-20 02:27:34,132 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:27:46,112 | INFO | Entering Username : Wrong
+2026-07-20 02:27:46,781 | INFO | Entering Password
+2026-07-20 02:27:46,927 | INFO | Clicking Login Button
+2026-07-20 02:27:46,991 | INFO | Invalid Credentials Displayed
+2026-07-20 02:27:48,888 | INFO | Login Failed Successfully
+2026-07-20 02:27:48,888 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:27:53,664 | INFO | ========== Logout Test Started ==========
+2026-07-20 02:27:53,664 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:28:01,991 | INFO | Entering Username : Admin
+2026-07-20 02:28:02,612 | INFO | Entering Password
+2026-07-20 02:28:02,708 | INFO | Clicking Login Button
+2026-07-20 02:28:06,398 | INFO | Logout Successful
+2026-07-20 02:28:06,398 | INFO | ========== Logout Test Finished ==========
+2026-07-20 02:37:55,805 | INFO | ========== Invalid Login Test Started ==========
+2026-07-20 02:37:55,807 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:38:01,512 | INFO | Entering Username : Admin
+2026-07-20 02:38:02,399 | INFO | Entering Password
+2026-07-20 02:38:02,595 | INFO | Clicking Login Button
+2026-07-20 02:38:02,750 | INFO | Invalid Credentials Displayed
+2026-07-20 02:38:04,326 | INFO | Invalid Login Verified
+2026-07-20 02:38:04,327 | INFO | ========== Invalid Login Test Finished ==========
+2026-07-20 02:38:09,176 | INFO | ========== Login Test Started ==========
+2026-07-20 02:38:09,176 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:38:18,059 | INFO | Entering Username : Admin
+2026-07-20 02:38:18,720 | INFO | Entering Password
+2026-07-20 02:38:18,813 | INFO | Clicking Login Button
+2026-07-20 02:38:21,567 | INFO | Login Successful
+2026-07-20 02:38:21,568 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:38:26,154 | INFO | ========== Login Test Started ==========
+2026-07-20 02:38:26,155 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:38:33,402 | INFO | Entering Username : Admin
+2026-07-20 02:38:34,201 | INFO | Entering Password
+2026-07-20 02:38:34,288 | INFO | Clicking Login Button
+2026-07-20 02:38:34,336 | INFO | Invalid Credentials Displayed
+2026-07-20 02:38:36,634 | INFO | Login Failed Successfully
+2026-07-20 02:38:36,634 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:38:41,195 | INFO | ========== Login Test Started ==========
+2026-07-20 02:38:41,196 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:38:50,769 | INFO | Entering Username : Wrong
+2026-07-20 02:38:51,689 | INFO | Entering Password
+2026-07-20 02:38:51,776 | INFO | Clicking Login Button
+2026-07-20 02:38:51,830 | INFO | Invalid Credentials Displayed
+2026-07-20 02:38:55,018 | INFO | Login Failed Successfully
+2026-07-20 02:38:55,020 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:38:59,634 | INFO | ========== Login Test Started ==========
+2026-07-20 02:38:59,636 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:39:08,273 | INFO | Entering Username : Wrong
+2026-07-20 02:39:09,457 | INFO | Entering Password
+2026-07-20 02:39:09,560 | INFO | Clicking Login Button
+2026-07-20 02:39:09,638 | INFO | Invalid Credentials Displayed
+2026-07-20 02:39:12,024 | INFO | Login Failed Successfully
+2026-07-20 02:39:12,024 | INFO | ========== Login Test Finished ==========
+2026-07-20 02:39:16,677 | INFO | ========== Logout Test Started ==========
+2026-07-20 02:39:16,678 | INFO | Opening OrangeHRM Login Page
+2026-07-20 02:39:24,817 | INFO | Entering Username : Admin
+2026-07-20 02:39:25,438 | INFO | Entering Password
+2026-07-20 02:39:25,541 | INFO | Clicking Login Button
+2026-07-20 02:39:28,890 | INFO | Logout Successful
+2026-07-20 02:39:28,890 | INFO | ========== Logout Test Finished ==========
